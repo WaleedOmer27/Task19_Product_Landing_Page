@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header id="header">
+    <nav class="navbar">
+      <div class="logo">MyProduct</div>
+      <ul class="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#footer">Contact</a></li>
+      </ul>
+      <div class="hamburger">&#9776;</div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-content" data-aos="fade-up">
+      <h1>Amazing Product</h1>
+      <p>Boost your productivity with our all-in-one solution.</p>
+      <a href="#pricing" class="btn">Get Started</a>
+    </div>
+    <div class="hero-image" data-aos="zoom-in">
+      <img src="img/l2.png" alt="Product Illustration">
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section id="features">
+    <h2>Features</h2>
+    <div class="features-grid">
+      <div class="feature-card" data-aos="flip-left">
+        <i class="fas fa-bolt fa-2x"></i>
+        <h3>Fast</h3>
+        <p>Experience lightning-fast performance and reliability.</p>
+      </div>
+      <div class="feature-card" data-aos="flip-left" data-aos-delay="100">
+        <i class="fas fa-lock fa-2x"></i>
+        <h3>Secure</h3>
+        <p>Your data is always safe with top-notch encryption.</p>
+      </div>
+      <div class="feature-card" data-aos="flip-left" data-aos-delay="200">
+        <i class="fas fa-cogs fa-2x"></i>
+        <h3>Customizable</h3>
+        <p>Tailor the product to suit your workflow seamlessly.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing">
+    <h2>Pricing</h2>
+    <div class="toggle-container">
+      <span>Monthly</span>
+      <label class="switch">
+        <input type="checkbox" id="price-toggle">
+        <span class="slider"></span>
+      </label>
+      <span>Yearly</span>
+    </div>
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <h3>Basic</h3>
+        <p class="price" data-monthly="$9" data-yearly="$90">$9</p>
+        <ul>
+          <li>✔ Core Features</li>
+          <li>✔ Email Support</li>
+        </ul>
+        <a href="#" class="btn">Choose</a>
+      </div>
+      <div class="pricing-card recommended">
+        <h3>Standard</h3>
+        <p class="price" data-monthly="$19" data-yearly="$190">$19</p>
+        <ul>
+          <li>✔ All Basic Features</li>
+          <li>✔ Priority Support</li>
+          <li>✔ Extra Integrations</li>
+        </ul>
+        <a href="#" class="btn">Choose</a>
+      </div>
+      <div class="pricing-card">
+        <h3>Premium</h3>
+        <p class="price" data-monthly="$29" data-yearly="$290">$29</p>
+        <ul>
+          <li>✔ All Standard Features</li>
+          <li>✔ Dedicated Manager</li>
+          <li>✔ Unlimited Access</li>
+        </ul>
+        <a href="#" class="btn">Choose</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section id="testimonials">
+    <h2>What Our Customers Say</h2>
+    <div class="testimonial-container">
+      <div class="testimonial-slide active">
+        <p>"This product changed the way I work. Highly recommend!"</p>
+        <h4>- Alex, Developer</h4>
+      </div>
+      <div class="testimonial-slide">
+        <p>"Superb quality and amazing support team!"</p>
+        <h4>- Maria, Designer</h4>
+      </div>
+      <div class="testimonial-slide">
+        <p>"Affordable and powerful. My go-to tool every day."</p>
+        <h4>- John, Entrepreneur</h4>
+      </div>
+    </div>
+    <div class="testimonial-nav">
+      <span class="dot active"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section id="newsletter">
+    <h2>Subscribe to our Newsletter</h2>
+    <form id="newsletter-form">
+      <input type="email" id="newsletter-email" placeholder="Enter your email" required>
+      <button type="submit" class="btn">Subscribe</button>
+    </form>
+    <p id="newsletter-msg"></p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form id="contact-form">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p id="contact-msg"></p>
+  </section>
+    
+  <!-- Footer -->
+  <footer id="footer">
+    <p>Contact us: contact@myproduct.com</p>
+    <div class="social-links">
+      <a href="#"><i class="fab fa-facebook"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+    </div>
+    <p>&copy; 2025 MyProduct. All rights reserved.</p>
+  </footer>
+
+  <button id="back-to-top">↑</button>
+  <button id="dark-mode-toggle">🌙</button>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
